@@ -1,11 +1,11 @@
-# AGENTS.md — Component
+# AGENTS.md — SigmaOS-mesa
 
 Machine-readable rules for AI agents working in this repository.
 
 ## Build & Test
 
 ```sh
-# Build/test commands to be added
+No build step — config/docs/data component.
 ```
 
 ## Rules

@@ -1,5 +1,5 @@
 // Copyright © 2024 Collabora, Ltd and Red Hat, Inc.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 //! H264 decode implementation. Takes inspiration from the early C version
 //! written by Dave Airlie.

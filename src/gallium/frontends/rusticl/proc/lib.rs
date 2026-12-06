@@ -1,5 +1,5 @@
 // Copyright 2023 Red Hat.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 extern crate proc_macro;
 use proc_macro::Delimiter;

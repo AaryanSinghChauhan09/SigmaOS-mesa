@@ -1,5 +1,5 @@
 // Copyright © 2024 Igalia S.L.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 pub mod as_slice;
 pub mod bindings;

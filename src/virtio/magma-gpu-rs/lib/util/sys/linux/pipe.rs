@@ -1,5 +1,5 @@
 // Copyright 2026 Google
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use std::os::fd::AsFd;
 

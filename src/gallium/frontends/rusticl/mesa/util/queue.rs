@@ -1,5 +1,5 @@
 // Copyright 2025 Seán de Búrca.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 //! An abstraction of mesa's `util_queue` and related primitives for
 //! asynchronous, queue-based execution of arbitrary jobs.

@@ -1,5 +1,5 @@
 // Copyright © 2022 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use crate::api::{GetDebugFlags, ShaderBin, DEBUG};
 use crate::hw_runner::{Context, PushBuilder, RunConfig, Runner, BO, CB0};

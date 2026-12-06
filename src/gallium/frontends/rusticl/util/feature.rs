@@ -1,5 +1,5 @@
 // Copyright 2022 Thomas Debesse.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 #[macro_export]
 macro_rules! has_required_feature {

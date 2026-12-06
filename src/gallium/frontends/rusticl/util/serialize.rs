@@ -1,5 +1,5 @@
 // Copyright 2022 Red Hat.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 /// Casts a &[T] to a [&u8] without copying.
 /// Inspired by cast_slice from the bytemuck crate. Drop this copy once external crates are supported.

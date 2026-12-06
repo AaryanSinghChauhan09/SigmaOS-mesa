@@ -1,5 +1,5 @@
 // Copyright © 2024 Valve Corp. and Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use crate::extent::{units, Extent4D, Offset4D};
 use crate::tiling::{GOBType, Tiling};

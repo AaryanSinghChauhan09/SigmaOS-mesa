@@ -1,5 +1,5 @@
 // Copyright 2026 Mesa3D authors
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use crate::util::sys::darwin::mach::ReceiveRight;
 use crate::util::sys::darwin::message::IncomingMessage;

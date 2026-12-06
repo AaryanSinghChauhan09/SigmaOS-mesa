@@ -1,5 +1,5 @@
 // Copyright © 2025 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //
 // This file specifies and encodes the descriptor for storage images
 // on Kepler.

@@ -1,5 +1,5 @@
 // Copyright 2026 Red Hat, Inc.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 //! Stub atomic memory synchronization implementation for Windows.
 //!

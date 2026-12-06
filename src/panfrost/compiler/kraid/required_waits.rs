@@ -1,5 +1,5 @@
 // Copyright © 2026 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use crate::flow::FlowWaitBit;
 use crate::ir::{Instr, Op, Shader};

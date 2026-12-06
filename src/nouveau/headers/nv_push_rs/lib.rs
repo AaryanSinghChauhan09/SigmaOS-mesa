@@ -1,5 +1,5 @@
 // Copyright © 2024 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use nvidia_headers::ArrayMthd;
 use nvidia_headers::Mthd;

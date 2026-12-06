@@ -1,5 +1,5 @@
 // Copyright © 2025 Red Hat.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 #![allow(non_camel_case_types)]
 
 use crate::ir::*;

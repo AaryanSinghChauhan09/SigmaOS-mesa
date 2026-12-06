@@ -1,5 +1,5 @@
 // Copyright © 2024 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 extern crate nil_rs_bindings;
 extern crate nvidia_headers;

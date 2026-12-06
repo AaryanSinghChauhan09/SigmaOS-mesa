@@ -1,5 +1,5 @@
 // Copyright © 2026 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 //! Abstraction layer on top of pan_kmod and libdrm.
 //!

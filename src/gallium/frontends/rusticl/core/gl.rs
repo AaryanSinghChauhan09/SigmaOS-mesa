@@ -1,5 +1,5 @@
 // Copyright 2023 Antonio Gomes.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use crate::api::icd::*;
 use crate::api::types::*;

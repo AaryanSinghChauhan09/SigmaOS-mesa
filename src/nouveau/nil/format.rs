@@ -1,5 +1,5 @@
 // Copyright © 2024 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use nil_rs_bindings::*;
 use nvidia_headers::classes::{cla297, clb097, clb197};

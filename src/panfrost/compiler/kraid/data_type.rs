@@ -1,5 +1,5 @@
 // Copyright © 2026 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use kraid_proc_macros::DataType;
 use std::num::NonZeroU8;

@@ -1,5 +1,5 @@
 // Copyright 2026 Mesa3D authors
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use std::ffi::c_void;
 use std::ptr::null_mut;

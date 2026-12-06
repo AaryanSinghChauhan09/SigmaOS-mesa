@@ -1,5 +1,5 @@
 // Copyright 2023 Dr. David Alan Gilbert.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use crate::pipe::context::*;
 

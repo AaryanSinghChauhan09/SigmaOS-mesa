@@ -1,6 +1,6 @@
 // Copyright © 2026 Collabora, Ltd.
 // Copyright © 2026 Arm Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use crate::debug::{DEBUG, DebugFlags};
 use crate::flow::FlowWaitBit;

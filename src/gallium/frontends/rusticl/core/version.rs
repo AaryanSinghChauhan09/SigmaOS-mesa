@@ -1,5 +1,5 @@
 // Copyright 2020 Red Hat.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use rusticl_opencl_gen::*;
 

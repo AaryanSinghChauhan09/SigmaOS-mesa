@@ -1,5 +1,5 @@
 // Copyright 2026 Mesa3D authors
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use std::fs::File;
 use std::io::Error;

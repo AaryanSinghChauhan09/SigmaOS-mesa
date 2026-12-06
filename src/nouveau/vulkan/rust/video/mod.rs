@@ -1,5 +1,5 @@
 // Copyright © 2024 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 //
 // Thanks to Averne for the work on the Nvdec tracer. None of the decode work
 // would have been possible otherwise.

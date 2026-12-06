@@ -1,5 +1,5 @@
 // Copyright © 2024 Mel Henning
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use std::collections::{hash_map, HashMap};
 use std::hash::{BuildHasher, Hash};

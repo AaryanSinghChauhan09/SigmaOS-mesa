@@ -1,5 +1,5 @@
 // Copyright 2022 Red Hat.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use mesa_rust_gen::util_get_cpu_caps;
 

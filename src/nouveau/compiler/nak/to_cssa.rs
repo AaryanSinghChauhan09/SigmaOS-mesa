@@ -1,5 +1,5 @@
 // Copyright © 2023 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use crate::api::{GetDebugFlags, DEBUG};
 use crate::ir::*;

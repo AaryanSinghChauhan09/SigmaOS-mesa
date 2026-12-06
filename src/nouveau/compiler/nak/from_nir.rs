@@ -1,5 +1,5 @@
 // Copyright © 2022 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 #![allow(non_upper_case_globals)]
 

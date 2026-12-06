@@ -1,5 +1,5 @@
 // Copyright © 2023 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use proc_macro::TokenStream;
 use proc_macro2::TokenStream as TokenStream2;

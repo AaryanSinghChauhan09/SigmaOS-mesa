@@ -1,5 +1,5 @@
 // Copyright © 2024 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 /// A Rust version of the `vk_find_struct` macro. Uses the `paste` crate to call
 /// the equivalent C function.

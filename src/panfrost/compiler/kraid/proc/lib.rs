@@ -1,5 +1,5 @@
 // Copyright © 2026 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 extern crate proc_macro;
 extern crate proc_macro2;

@@ -1,5 +1,5 @@
 // Copyright 2024 Red Hat.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use std::{num::NonZeroU64, ops::DerefMut, pin::Pin};
 

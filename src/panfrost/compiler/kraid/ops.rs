@@ -1,5 +1,5 @@
 // Copyright © 2026 Collabora, Ltd.
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 //! Definition of all opcodes and the [Op] struct linking them together.
 //! This is a superset of what all supported hardware can implement, many

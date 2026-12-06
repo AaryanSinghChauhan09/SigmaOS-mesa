@@ -1,5 +1,5 @@
 // Copyright © 2025 Valve Corporation
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-or-later
 
 use crate::ir::*;
 use compiler::cfg::CFGBuilder;

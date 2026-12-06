@@ -15,7 +15,7 @@ jobs:
       MESON_EXEC: /Users/runner/Library/Python/3.11/bin/meson
     steps:
     - name: Checkout
-      uses: actions/checkout@v3
+      uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
     - name: Install Dependencies
       run: |
         cat > Brewfile <<EOL
@@ -51,7 +51,7 @@ jobs:
       run: $MESON_EXEC install -C build --destdir $PWD/install
     - name: 'Upload Artifact'
       if: always()
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@ff15f0306b3f739f7b6fd43fb5d26cd321bd4de5 # v3
       with:
         name: macos-${{ matrix.glx_option }}-result
         path: |

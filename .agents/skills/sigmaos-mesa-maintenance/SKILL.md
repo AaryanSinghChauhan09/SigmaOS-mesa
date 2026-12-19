@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mesa-maintenance
-description: Maintain SigmaOS-mesa (system): SigmaOS component
+description: "Maintain SigmaOS-mesa (system): SigmaOS component"
 ---
 
 # SigmaOS-mesa Maintenance & Parity Skill

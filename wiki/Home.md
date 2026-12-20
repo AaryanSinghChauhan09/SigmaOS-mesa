@@ -1,6 +1,6 @@
 # SigmaOS-mesa
 
-SigmaOS component
+Mesa 3D graphics library integration for SigmaOS.
 
 ## Overview
 

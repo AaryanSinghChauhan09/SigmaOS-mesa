@@ -5,7 +5,13 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-No build step — config/docs/data component.
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+
+# Vendored Mesa source tree (src/ subdirs) builds with Meson when needed:
+meson setup build && meson compile -C build
 ```
 
 ## Rules

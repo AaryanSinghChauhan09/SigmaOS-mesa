@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-mesa
 - **Description:** Mesa 3D graphics library integration for SigmaOS
-- **Implementation:** Rust crate — 262 source file(s), ~133501 LOC
+- **Implementation:** Rust — 262 source file(s), ~133501 LOC + 133 shell script(s), ~9827 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)

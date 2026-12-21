@@ -3,3 +3,6 @@ name = "SigmaOS-mesa"
 version = "0.1.0"
 description = "Mesa 3D graphics library integration for SigmaOS"
 license = "GPL-3.0-or-later"
+
+[maturity]
+status = "implemented"

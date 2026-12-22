@@ -4,5 +4,9 @@ version = "0.1.0"
 description = "Mesa 3D graphics library integration for SigmaOS"
 license = "GPL-3.0-or-later"
 
+[contract]
+provides = ["sigmaos-mesa"]
+depends_on = []
+
 [maturity]
 status = "implemented"

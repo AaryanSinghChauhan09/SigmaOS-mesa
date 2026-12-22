@@ -6,7 +6,7 @@ Mesa 3D graphics library integration for SigmaOS
 
 SigmaOS-mesa is a SigmaOS component. 
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-mesa`
 
 **Depends on:** (none)
 

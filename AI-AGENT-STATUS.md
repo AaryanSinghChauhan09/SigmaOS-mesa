@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 262 source file(s), ~133501 LOC + 133 shell script(s), ~9827 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore: untrack cargo target/ build artifacts and ignore them (2026-12-22)
+- **Working tree:** clean
 
 ## Connection status
 

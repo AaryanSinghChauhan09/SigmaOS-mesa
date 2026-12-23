@@ -9,4 +9,4 @@ provides = ["sigmaos-mesa"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
